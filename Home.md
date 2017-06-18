@@ -13,7 +13,7 @@ Next, clone the repo from your fork and do `npm install` in the root folder. Thi
 
 ### Code-style:
 
-Now, both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.
+Both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.
 
 Additional platform-specific code can be added to ios.index.js or android.index.js respectively.
 
@@ -37,7 +37,7 @@ Once that's done, it's recommended that you comment out imports, focussing to ge
 
 ### Tips on getting the components functional:
 
-<div> and <span> tags roughly translate to <View> and <Text> tags, broadly speaking in react-native. It will require additional tweaking. You can take a look at some of the native components which we should use instead of external libraries unless absolutely necessary 
+<div> and <span> tags roughly translate to <View> and <Text> tags, broadly speaking in react-native. It will require additional tweaking. You can take a look at some of the react-native components which we should use instead of external libraries unless absolutely necessary 
 
 [here](https://facebook.github.io/react-native/docs/components-and-apis.html).
 
