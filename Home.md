@@ -1,1 +1,49 @@
-Welcome to the WeVoteReactNative wiki!
+# Welcome to the WeVoteReactNative wiki!
+
+If you're an engineer working on the WeVote WebApp and are looking to get started to contributing to the ReactNative project, this is the place to be!
+
+### Setup:
+
+First, we have to ensure that the projects are running in the simulators properly.
+
+If you are interested in working on the iOS project, ensure you have xcode installed on your machine. 
+If you are interested in working on the android project, ensure you have android studio installed on your machine.
+
+Next, clone the repo from your fork and do `npm install` in the root folder. This'll ensure all the dependencies are taken care of.
+
+### Code-style:
+
+Now, both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.
+
+Additional platform-specific code can be added to ios.index.js or android.index.js respectively.
+
+The file structure we are maintaining is flux-based, and kept as close as possible to the WebApp project.
+What this means is that most of the backend libraries will work as they are. The main changes that have to take place are with the frontend/UX part of the app. Luckily, we have some great libraries for doing so (see [react-native elements](https://github.com/react-native-training/react-native-elements)).
+
+### Why are we using react-native elements over nativebase and shoutem? 
+
+The latter two don't have the community backing and stability that the former does. Based on the research I've done, the best option for LTS and compatibility with future elements is most likely react-native elements.
+
+### How will we handle navigation?
+
+[react-navigation](https://github.com/react-community/react-navigation) is the way to go for navigation. With customisable navigation components, it suits the need for what we need to build, more specifically - our header. 
+(See design for more details).
+
+### What if I want to work on importing a new component from the WebApp into the WeVoteReactNative?
+
+Just follow the same structure that we already have in place in terms of files. `.jsx` files will have to be renamed to `.js` files.
+Starting from the `routes` or what we call `scenes` in react-native, place the required scene, and work your way backwards, adding all the required actions, stores, utils, etc,. which are required.
+Once that's done, it's recommended that you comment out imports, focussing to get a singular aspect rendering correctly.
+
+### Tips on getting the components functional:
+
+<div> and <span> tags roughly translate to <View> and <Text> tags, broadly speaking in react-native. It will require additional tweaking. You can take a look at some of the native components which we should use instead of external libraries unless absolutely necessary 
+
+[here](https://facebook.github.io/react-native/docs/components-and-apis.html).
+
+
+### Other notes:
+
+We use the react-router library in WebApp. We can use the [react-native router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-native) library for react-native.
+
+For svg-icons, we use react-svg-icons in WebApp. I recommend using [react-native-svg](https://github.com/react-native-community/react-native-svg) to handle the same for react-native. An alternative would be to use the `ART` library which is a part of the actual react-native library, and just requires linking. The issue with the `ART` library at the moment, is the lack of documentation. In the future, that is what we should be looking at.
