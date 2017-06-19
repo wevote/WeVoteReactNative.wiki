@@ -47,3 +47,11 @@ Once that's done, it's recommended that you comment out imports, focussing to ge
 We use the react-router library in WebApp. We can use the [react-native router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-native) library for react-native.
 
 For svg-icons, we use react-svg-icons in WebApp. I recommend using [react-native-svg](https://github.com/react-native-community/react-native-svg) to handle the same for react-native. An alternative would be to use the `ART` library which is a part of the actual react-native library, and just requires linking. The issue with the `ART` library at the moment, is the lack of documentation. In the future, that is what we should be looking at.
+
+### Cool stuff:
+
+[onesignal](https://onesignal.com/) (push notifications) 
+
+[js coach](https://js.coach/react-native?sort=popular) (popular react-native packages)
+
+[codepush](https://microsoft.github.io/code-push/) (to manage app updates)
