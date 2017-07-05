@@ -11,6 +11,10 @@ If you are interested in working on the android project, ensure you have android
 
 Next, clone the repo from your fork and do `npm install` in the root folder. This'll ensure all the dependencies are taken care of.
 
+### Why all the different branches?
+
+The `master` branch is kept for a working version from which we will periodically merge snapshots of `develop` branch from. `develop` is a branch which will always be functional for anyone to test out and we will merge working changes from `fluxbranch` onto `develop`. `fluxbranch` is for changes which may break the app.
+
 ### Code-style:
 
 Both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.
