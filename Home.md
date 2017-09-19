@@ -30,8 +30,7 @@ The latter two don't have the community backing and stability that the former do
 
 ### How will we handle navigation?
 
-[react-navigation](https://github.com/react-community/react-navigation) is the way to go for navigation. With customisable navigation components, it suits the need for what we need to build, more specifically - our header. 
-(See design for more details).
+[react-native-router-flux v4](https://github.com/aksonov/react-native-router-flux), built on top of [react-navigation](https://github.com/react-community/react-navigation) is how we will manage navigation.
 
 ### What if I want to work on importing a new component from the WebApp into the WeVoteReactNative?
 
