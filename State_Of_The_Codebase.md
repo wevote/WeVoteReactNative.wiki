@@ -21,7 +21,7 @@
     });
 
 ```
-Instead we import browserHistory from "react-router" and do something like 
+Instead throughout the code we import browserHistory from "react-router" and do something like 
 
 ```JavaScript
     import { browserHistory } from "react-router";
