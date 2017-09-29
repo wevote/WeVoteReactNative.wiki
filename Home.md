@@ -11,6 +11,9 @@ If you are interested in working on the android project, ensure you have android
 
 Next, clone the repo from your fork and do `npm install` in the root folder. This'll ensure all the dependencies are taken care of.
 
+### State of the codebase
+This [[State_Of_The_Codebase]] wiki page is like a whiteboard of the current state.  Feel free to update it with new knowlege and clues for our developers.
+
 ### Why all the different branches?
 
 The `master` branch is kept for a working version from which we will periodically merge snapshots of `develop` branch from. `develop` is a branch which will always be functional for anyone to test out and we will merge working changes from `fluxbranch` onto `develop`. `fluxbranch` is for changes which may break the app.
