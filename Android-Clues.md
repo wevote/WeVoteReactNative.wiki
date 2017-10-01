@@ -6,8 +6,12 @@
 
 So far it seems like those Facebook guys like iOS much better than Android, the tools are better for iOS, the instructions are better for iOS.  And probably since all the app developer $ is in iOS, the github issues and stack overflow issues are more helpful for iOS.
 
-Open Android Studio, by selecting the android dir in WeVoteReactNative
+Open Android Studio, by selecting the android dir in WeVoteReactNative.
+
 Android Studio seems to not be useful for the JavaScript part, only for the packing, simulator launching, Java and logger viewing for the app.  
+
+Some pictures from my setup:
+
 
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
 Make sure your (in the terminal)  ~/.bash_profile
