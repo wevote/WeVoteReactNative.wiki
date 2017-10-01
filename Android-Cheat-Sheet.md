@@ -1,10 +1,14 @@
-# Android Cheat Sheet
+# Some Useful Articles
 
-[https://facebook.github.io/react-native/releases/0.45/docs/getting-started.html#content](https://facebook.github.io/react-native/releases/0.45/docs/getting-started.html#content)
-[https://medium.com/@sunilk/react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android-2df123138640](https://medium.com/@sunilk/react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android-2df123138640)
-[https://medium.com/@deepak.gulati/running-react-native-app-on-the-android-emulator-11bf309443eb](https://medium.com/@deepak.gulati/running-react-native-app-on-the-android-emulator-11bf309443eb)
+[react-native getting-started.html](https://facebook.github.io/react-native/releases/0.45/docs/getting-started.html#content)
 
-So far it seems like those Facebook guys like iOS much better than Android, the tools are better for iOS, the instructions are better for iOS.  And probably since all the app developer $ is in iOS, the github issues and stack overflow issues are more helpful for iOS.
+[medium.com react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android](https://medium.com/@sunilk/react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android-2df123138640)
+
+[medium.com running-react-native-app-on-the-android-emulator](https://medium.com/@deepak.gulati/running-react-native-app-on-the-android-emulator-11bf309443eb)
+
+So far it seems like those Facebook guys like iOS much better than Android, the tools are better for iOS and the instructions are better for iOS.  And probably since all the app developer $ is in iOS, the github issues and stack overflow issues are more helpful for iOS.
+
+So some clues...
 
 Open Android Studio, by selecting the android dir in WeVoteReactNative.
 
@@ -21,16 +25,15 @@ Some pictures from my setup:
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Debug Tab.png]]
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Profiling Tab.png]]
 
+# Issues resolved
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
-Make sure your (in the terminal)  ~/.bash_profile
-contains (substitute in your path!)
+In at terminal window, make sure your  `~/.bash_profile` contains (substitute in your path!)
 ```
 export ANDROID_HOME=/Users/stevepodell/Library/Android/sdk
 export PATH=$PATH:$ANDROID_HOME/tools
 export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
-Then 
-```source ~/.bash_profile```
+Then `source ~/.bash_profile`
 
 ## A problem occurred configuring project ':app'. Could not resolve all dependencies for configuration ':app:_debugApkCopy'
 The full error is
