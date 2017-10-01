@@ -15,7 +15,7 @@ Next, clone the repo from your fork and do `npm install` in the root folder. Thi
 This [[State_Of_The_Codebase]] wiki page is like a whiteboard of the current staten of the Native project.  Feel free to update it with new knowledge and clues for our developers.
 
 ### Android Setup and Debug Clues
-[Android Clues]
+[[Android Clues]]
 
 ### Why all the different branches?
 
