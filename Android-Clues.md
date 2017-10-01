@@ -12,6 +12,14 @@ Android Studio seems to not be useful for the JavaScript part, only for the pack
 
 Some pictures from my setup:
 
+10/1/17 -- these images won't display until my pull request gets approved.
+
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Main Screen.png]]
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Proj Structure SDK Tab.png]]
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config General Tab.png]]
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Misc Tab.png]]
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Debug Tab.png]]
+[[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Profiling Tab.png]]
 
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
 Make sure your (in the terminal)  ~/.bash_profile
