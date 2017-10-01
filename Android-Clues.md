@@ -1,4 +1,4 @@
-# Android Cheat Sheet (This is super rough, but hopefully helpful.)
+# Android Cheat Sheet
 
 [https://facebook.github.io/react-native/releases/0.45/docs/getting-started.html#content](https://facebook.github.io/react-native/releases/0.45/docs/getting-started.html#content)
 [https://medium.com/@sunilk/react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android-2df123138640](https://medium.com/@sunilk/react-native-my-developer-guide-to-configure-build-and-publish-using-mac-for-android-2df123138640)
@@ -66,7 +66,9 @@ Commenting the @Override in node_modules/react-native-oauth/android/src/main/jav
         return Collections.emptyList();
     }
 ```
-
-
-
+## If a packaging terminal session is not automatically started by Android Studio
+Do it yourself...
+```
+/usr/local/bin/node /Users/<adjust for your actual path>/NodeEnvironments/WebAppEnv/lib/node_modules/react-native-cli start
+```
 
