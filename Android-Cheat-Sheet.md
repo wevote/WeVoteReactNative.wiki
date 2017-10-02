@@ -10,12 +10,6 @@
 
 So far it seems like those Facebook guys like iOS much better than Android, the tools are better for iOS and the instructions are better for iOS.  And probably since all the app developer $ is in iOS, the github issues and stack overflow issues are more helpful for iOS.
 
-So some clues...
-
-Open Android Studio, by selecting the android dir in WeVoteReactNative.
-
-Android Studio seems to not be useful for the JavaScript part, only for the packing, simulator launching, Java and logger viewing for the app.  
-
 Some pictures from my setup:
 
 10/1/17 -- these images won't display until my pull request gets approved.
@@ -26,6 +20,20 @@ Some pictures from my setup:
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Misc Tab.png]]
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Debug Tab.png]]
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Profiling Tab.png]]
+
+
+# Debugging react-native Android:
+
+Open Android Studio, by selecting the android dir within the WeVoteReactNative dir.
+
+Android Studio seems to not be useful for the JavaScript part, only for the packing, simulator launching, Java and logger viewing for the app.  
+
+You need to get a simulator running before going much further.  As of October 2, 2017 don't choose the latest 8.0 Nougat, instead use 7.1 Marshmellow -- react-native-oauth has a problem with 8.0 
+
+If you run into compile issues, see the following section.
+
+Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press Command+M to see the simulator menu, and click "Remote debugging enabled"
+
 
 # Issues resolved
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
