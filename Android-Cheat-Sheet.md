@@ -32,7 +32,7 @@ You need to get a simulator running before going much further.  As of October 2,
 
 If you run into compile issues, see the following section.
 
-Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press Command+M to see the simulator menu, and click "Remote debugging enabled"
+Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press Command+M to see the simulator menu, and click "Debug JS Remotely" (This is like Command+D for iOS simulator debugging).  Then you should see 
 
 
 # Issues resolved
