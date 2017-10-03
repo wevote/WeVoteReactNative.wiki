@@ -36,6 +36,11 @@ Once the simulator is running, and you have the JavaScript packager is running o
 
 
 # Issues you may encounter
+## Unable to make XHR (ajax) requests to python server running on my Mac
+Never resolved this, but it works fine with the production api `https://api.wevoteusa.org/apis/v1/`
+
+See [React-native issue 10404](https://github.com/facebook/react-native/issues/10404)
+
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
 In at terminal window, make sure your  `~/.bash_profile` contains (substitute in your path!)
 ```
