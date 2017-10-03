@@ -35,7 +35,7 @@ If you run into compile issues, see the following section.
 Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press ⌘+M to see the simulator menu, and click "Debug JS Remotely" (This is like ⌘+D for iOS simulator debugging).  Then you should see the debuggerWorker.js in the Sources pane, click through to find your source files and apply breakpoints as needed.
 
 
-# Issues resolved
+# Issues you may encounter
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
 In at terminal window, make sure your  `~/.bash_profile` contains (substitute in your path!)
 ```
