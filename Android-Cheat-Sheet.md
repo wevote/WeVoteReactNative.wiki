@@ -28,7 +28,7 @@ Open Android Studio, by selecting the android dir within the WeVoteReactNative d
 
 Android Studio is not be useful for the JavaScript part, only for the Java, packing, simulator launching, and logger viewing for the app.  
 
-You need to get a simulator running before going much further.  I used the free one that comes from Facebook (not OreoGenymotion).  And Nuclide is no longer available for react-native.  As of October 2, 2017 don't choose the latest 8.0 Nougat, instead use 7.1 Nougat -- react-native-oauth has a problem with 8.0.
+You need to get a simulator running before going much further.  I used the free one that comes from Facebook (not Genymotion).  And Nuclide is no longer available for react-native.  As of October 2, 2017 don't choose the latest 8.0 Nougat, instead use 7.1 Nougat -- react-native-oauth has a problem with 8.0.
 
 If you run into compile issues, see the following section.
 
@@ -40,6 +40,26 @@ Once the simulator is running, and you have the JavaScript packager is running o
 Never resolved this, but it works fine with the production api `https://api.wevoteusa.org/apis/v1/`
 
 See [React-native issue 10404](https://github.com/facebook/react-native/issues/10404)
+
+## App crashes on return from Twitter OAuth and needs to be restarted
+They are working on a fix for this... [Twitter Android Crash When Redirecting #142](https://github.com/fullstackreact/react-native-oauth/issues/142)
+
+Here is an (awful) temporary solution:  
+
+I was able to make it work, by copying OAuthManagerModule.java, and OAuthManagerProviders from this pull request [https://github.com/fullstackreact/react-native-oauth/pull/121](https://github.com/fullstackreact/react-native-oauth/pull/121)
+
+Gilnave's changes worked for me with one additional fix
+
+In OAuthManagerModule.java at line 410, I replaced
+```
+String oauthTokenSecret = (String) accessTokenMap.get("oauth_token_secret");
+```
+with
+```
+String oauthTokenSecret = (String) accessToken.getParameter("token_secret");
+```
+
+then it worked.
 
 ## Android Studio fails to compile the java/gradle with a “Configure Build” error
 In at terminal window, make sure your  `~/.bash_profile` contains (substitute in your path!)
