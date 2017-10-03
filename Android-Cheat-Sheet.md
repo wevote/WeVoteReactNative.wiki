@@ -26,13 +26,13 @@ Some pictures from my setup:
 
 Open Android Studio, by selecting the android dir within the WeVoteReactNative dir.
 
-Android Studio seems to not be useful for the JavaScript part, only for the packing, simulator launching, Java and logger viewing for the app.  
+Android Studio is not be useful for the JavaScript part, only for the Java, packing, simulator launching, and logger viewing for the app.  
 
-You need to get a simulator running before going much further.  As of October 2, 2017 don't choose the latest 8.0 Nougat, instead use 7.1 Marshmellow -- react-native-oauth has a problem with 8.0 
+You need to get a simulator running before going much further.  I used the free one that comes from Facebook (not OreoGenymotion).  And Nuclide is no longer available for react-native.  As of October 2, 2017 don't choose the latest 8.0 Nougat, instead use 7.1 Nougat -- react-native-oauth has a problem with 8.0.
 
 If you run into compile issues, see the following section.
 
-Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press Command+M to see the simulator menu, and click "Debug JS Remotely" (This is like Command+D for iOS simulator debugging).  Then you should see 
+Once the simulator is running, and you have the JavaScript packager is running on port 8081, you should see the app in the simulator.  On the app, press ⌘+M to see the simulator menu, and click "Debug JS Remotely" (This is like ⌘+D for iOS simulator debugging).  Then you should see the debuggerWorker.js in the Sources pane, click through to find your source files and apply breakpoints as needed.
 
 
 # Issues resolved
