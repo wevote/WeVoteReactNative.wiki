@@ -1,3 +1,8 @@
+# October 2017
+* In iOS we are getting a stream of `nw_connection_get_connected_socket <number> Connection has no connected handler` This appears to be a iOS 10 error.  It also seems to be dramatically slowing down the simulator see [react-native issue 10027](https://github.com/facebook/react-native/issues/10027) or it might be a [simulator issue](https://twitter.com/xenadu02)
+* [aksonov/react-native-router-flux](https://github.com/aksonov/react-native-router-flux) as it exists today is "working", I think we have more to learn before we can say it is working well, we should keep an eye on using the underlying [react-navigation](https://reactnavigation.org/) if it helps us.  
+* We need to convert all those react-router calls, to RNRF.
+
 # September 2017
 * react-native-oauth has been implemented for iOS for twitter, but only for the basic "happy path", we still need to handle failure to login to twitter.
 * The react-native-oauth implementation is simple once it got working, but to get it working on iOS was a tough deep dive into ObjectiveC debugging, and changing some c source files (which are now in our git).  It also took lots of configuration changes in XCode, those changes are captured in WeVoteReactNative.xcodeproj and WeVoteReactNative.xcworkspace.  Be careful with those files!
@@ -34,6 +39,5 @@ Instead throughout the code we import browserHistory from "react-router" and do 
         }
     });
 ```
-which seems to work, but it is ignoring our architectural direction -- the whole 'react-native-router-flux' universe as setup in WeVoteReactNative/src/js/scenes/App.js
-* We need to prove that we can use [aksonov/react-native-router-flux](https://github.com/aksonov/react-native-router-flux) as it exists today, or take a look at the underlying [react-navigation](https://reactnavigation.org/).  
-* Do we port all of those react-router calls, or see if they can co-exist.
+which seems to work, but it is ignoring our architectural direction -- the whole 'react-native-router-flux' (RNRF) universe as setup in WeVoteReactNative/src/js/scenes/App.js
+
