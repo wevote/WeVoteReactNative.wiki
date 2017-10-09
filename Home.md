@@ -12,7 +12,7 @@ If you are interested in working on the android project, ensure you have android
 Next, clone the repo from your fork and do `npm install` in the root folder. This'll ensure all the dependencies are taken care of.
 
 ### State of the codebase
-This [[State Of The Codebase]] wiki page is like a whiteboard of the current staten of the Native project.  Feel free to update it with new knowledge and clues for our developers.
+This [[State Of The Codebase]] wiki page is like a whiteboard of the current state of the Native project.  Feel free to update it with new knowledge and clues for our developers.
 
 ### Android Setup and Debug Clues
 [[Android-Cheat-Sheet]]
