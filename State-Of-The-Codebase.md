@@ -1,6 +1,7 @@
 # October 2017
+* There is some basic [aksonov/react-native-router-flux](https://github.com/aksonov/react-native-router-flux) (RNRF) working, but not in a maintainable well architected way.  RNRF recommends setting up a store that captures each routing, and listeners in each scene to detect and act on the changes.  Also look at RNRF's newish NavigationStore ... that might replace Actions.
 * In iOS we are getting a stream of `nw_connection_get_connected_socket <number> Connection has no connected handler` This appears to be a iOS 10 error.  It also seems to be dramatically slowing down the simulator see [react-native issue 10027](https://github.com/facebook/react-native/issues/10027) or it might be a [simulator issue](https://twitter.com/xenadu02)
-* [aksonov/react-native-router-flux](https://github.com/aksonov/react-native-router-flux) as it exists today is "working", I think we have more to learn before we can say it is working well, we should keep an eye on using the underlying [react-navigation](https://reactnavigation.org/) if it helps us.  
+
 * We need to convert all those react-router calls, to RNRF.
 
 # September 2017
