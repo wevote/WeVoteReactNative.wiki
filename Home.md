@@ -47,9 +47,9 @@ Once that's done, it's recommended that you comment out imports, focussing to ge
 
 ### Tips on getting the components functional:
 
-React-native does not use HTML, so all the `<div>` and `<span>` tags roughly translate to `<View>` and `<Text>` tags, <Button> translate to <TouchableOpacity>. It will require additional tweaking. You can take a look at some of the [react-native](https://facebook.github.io/react-native/docs/getting-started.html) components which should be our first choice, before adding in other external libraries .
+React-native does not use HTML, so all the `<div>` and `<span>` tags roughly translate to `<View>` and `<Text>` tags, and most `<Button>`s translate to `<TouchableOpacity>`. It will require additional tweaking.  [React-native](https://facebook.github.io/react-native/docs/getting-started.html) had a good set of standard components, try to use those first, before adding in other external libraries .
 
-[here](https://facebook.github.io/react-native/docs/components-and-apis.html).
+[React-native standard components here.](https://facebook.github.io/react-native/docs/components-and-apis.html).
 
 
 ### Other notes:
