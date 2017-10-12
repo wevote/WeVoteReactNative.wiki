@@ -19,11 +19,11 @@ This [[State Of The Codebase]] wiki page is like a whiteboard of the current sta
 
 ### Why all the different branches?
 
-The `master` branch is kept for a working version from which we will periodically merge snapshots of `develop` branch from. `develop` is a branch which will always be functional for anyone to test out and we will merge working changes from `fluxbranch` onto `develop`. `fluxbranch` is for changes which may break the app.
+The `master` branch is kept for a working version from which we will periodically merge snapshots of `develop` branch from. `develop` is a branch which will always be functional for anyone to test out.  ~~Obsolete September 2017: and we will merge working changes from `fluxbranch` onto `develop`. `fluxbranch` is for changes which may break the app.~~
 
 ### Code-style:
 
-Both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.
+Both iOS and android do have a common codebase, which is contained in the `App.js` file under the `js/scenes` directory.  `App.js` is called on startup from `index.android.js` and `index.ios.js.` which as of October 2017, are identical except in name.  In the few places where there is platform specific code, we use the `{ Platform }` component from `'react-native'` which can be queried as follows `(Platform.OS === 'ios')`.
 
 Additional platform-specific code can be added to ios.index.js or android.index.js for iOS and android respectively.
 
@@ -36,7 +36,7 @@ The latter two don't have the community backing and stability that the former do
 
 ### How will we handle navigation?
 
-[react-native-router-flux v4](https://github.com/aksonov/react-native-router-flux), built on top of [react-navigation](https://github.com/react-community/react-navigation) is how we will manage navigation.
+[react-native-router-flux v4](https://github.com/aksonov/react-native-router-flux), built on top of [react-navigation](https://github.com/react-community/react-navigation) is how we will manage navigation.  The native codebase still has many `{ Link, browserHistory }` calls that come from the `"react-router"` library that we used in the WebApp, all of those calls need to be converted to `react-native-router-flux` functions like `Actions.`
 
 ### What if I want to work on importing a new component from the WebApp into the WeVoteReactNative?
 
@@ -53,7 +53,7 @@ Once that's done, it's recommended that you comment out imports, focussing to ge
 
 ### Other notes:
 
-We use the react-router library in WebApp. We can use the [react-native router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-native) library for react-native.
+We use the react-router library in WebApp. ~~We can use the [react-native router](https://github.com/ReactTraining/react-router/tree/master/packages/react-router-native) library for react-native.~~
 
 For svg-icons, we use react-svg-icons in WebApp. I recommend using [react-native-svg](https://github.com/react-native-community/react-native-svg) to handle the same for react-native. An alternative would be to use the `ART` library which is a part of the actual react-native library, and just requires linking. The issue with the `ART` library at the moment, is the lack of documentation. In the future, that is what we should be looking at.
 
