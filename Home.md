@@ -17,6 +17,9 @@ This [[State Of The Codebase]] wiki page is like a whiteboard of the current sta
 ### Android Setup and Debug Clues
 [[Android-Cheat-Sheet]]
 
+### Facebook Native API Install
+This has been done for you, but is really complicated, and if something goes wrong [there is a good article that describes the background.](https://medium.com/@harinilabs/day-10-using-facebook-sdk-in-react-native-app-57405cfead63)
+
 ### Why all the different branches?
 
 The `master` branch is kept for a working version from which we will periodically merge snapshots of `develop` branch from. `develop` is a branch which will always be functional for anyone to test out.
