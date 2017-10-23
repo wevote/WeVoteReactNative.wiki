@@ -109,6 +109,8 @@ Do it yourself...
 ```
 /usr/local/bin/node /Users/<adjust for your actual path>/NodeEnvironments/WebAppEnv/lib/node_modules/react-native-cli start
 ```
+## manager.authorize threw an error: TypeError: Cannot read property 'start' of undefined
 
+This error started appearing in late October 2017, if you get it while signing into facebook, try signing out first.  We will fix this at some point, but not immediately.
 
 
