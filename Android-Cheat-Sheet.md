@@ -72,6 +72,8 @@ export PATH=$PATH:$ANDROID_HOME/platform-tools
 ```
 Then `source ~/.bash_profile`
 
+In Android Studio at Tools/Android/SDK Manager, change to the SDK Tools tab, and under Support Repository, uninstall the "Android Support Registry", then reinstall it.   
+
 ## A problem occurred configuring project ':app'. Could not resolve all dependencies for configuration ':app:_debugApkCopy'
 The full error is
 ```
