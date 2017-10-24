@@ -21,6 +21,8 @@ Some pictures from my setup:
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Debug Tab.png]]
 [[https://github.com/wevote/WeVoteReactNative/tree/develop/docs/images/Android Studio Run Config Profiling Tab.png]]
 
+# The Facebook SDK for iOS
+The [Facebook SDK for iOS](https://developers.facebook.com/docs/ios/getting-started/) needs the [facebook/react-native-fbsdk](https://github.com/facebook/react-native-fbsdk) to work.  The [facebook/react-native-fbsdk](https://github.com/facebook/react-native-fbsdk) is a wrapper for the [Facebook SDK for iOS](https://developers.facebook.com/docs/ios/getting-started/).  They are not redundant or duplicative!
 
 # Debugging react-native Android:
 
