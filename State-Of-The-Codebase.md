@@ -2,6 +2,8 @@
 * There is some basic [aksonov/react-native-router-flux](https://github.com/aksonov/react-native-router-flux) (RNRF) working, but not in a maintainable well architected way.  RNRF recommends setting up a store that captures each routing, and listeners in each scene to detect and act on the changes.  Also look at RNRF's newish NavigationStore ... that might replace Actions.
 * In iOS we are getting a stream of `nw_connection_get_connected_socket <number> Connection has no connected handler` This appears to be a iOS 10 error.  It also seems to be dramatically slowing down the simulator see [react-native issue 10027](https://github.com/facebook/react-native/issues/10027) or it might be a [simulator issue](https://twitter.com/xenadu02)
 * We need to convert all those react-router calls, to RNRF.
+* Debugging iOS and Android
+Currently iOS can run with local python server or the production python server, Android can only run with the production server, it has problems with localhost.  Clearly this can be fixed, but hasn't been yet.
 * Notes about the Facebook login
 There are four components to the Facebook SDKs for iOS, that are entirely or mostly finalized by "pod install"
   ```
