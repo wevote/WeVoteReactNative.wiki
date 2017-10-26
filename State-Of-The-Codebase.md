@@ -4,6 +4,7 @@
 * We need to convert all those react-router calls, to RNRF.
 * Debugging iOS and Android:  
 Currently iOS can run with local python server or the production python server, Android can only run with the production server, it has problems with localhost.  Clearly this can be fixed, but hasn't been yet.
+* The react-native-oauth project is behind on merging pull requests, so we are currently building from [Steve's fork](https://github.com/SailingSteve/react-native-oauth).  These changes are coming in queued up pull requests, but haven't been merged yet.  Once all the changes are in, we can switch over to the released npm version.
 * Notes about the Facebook login
 There are four components to the Facebook SDKs for iOS, that are entirely or mostly finalized by "pod install"
   ```
