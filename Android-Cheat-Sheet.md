@@ -39,12 +39,13 @@ Once the simulator is running, and you have the JavaScript packager is running o
 
 # Issues you may encounter
 ## Unable to make XHR (ajax) requests to python server running on my Mac
-The Android Emulator (in my case [Genymotion](https://www.genymotion.com/) runs in an Oracle [VirtualBox](https://www.virtualbox.org/) vm.  The VirtualBox has a specific virtual ip for accessing the localhost outside of the VBox (where the python API server is running).  In Config.js, the following configuration works:
+The Android Emulator (in my case [Genymotion](https://www.genymotion.com/) runs in an Oracle [VirtualBox](https://www.virtualbox.org/) vm.  The VirtualBox has a specific virtual ip for accessing the localhost outside of the VBox (where the python API server is running).  In Config.js, if you set LIVE_SERVER to false, the conditional code that follows should allow you to access the Python API server on your local:
+
 ```
-  WE_VOTE_SERVER_ROOT_URL: "http://10.0.3.2:8000/",
-  WE_VOTE_SERVER_ADMIN_ROOT_URL: "http://10.0.3.2:8000/admin/",
-  WE_VOTE_SERVER_API_ROOT_URL: "http://10.0.3.2:8000/apis/v1/",
+const LIVE_SERVER = false;  // is this the live production server?  (false for developers with local api servers)
 ```
+If you use the AVD emulator in the VM you will need to access localhost with  `http://10.0.2.2:8000/` and will need to change your config.js to match.
+If you are using Genymotion the default value of `http://10.0.3.2:8000/` will work as is.
 
 See [React-native issue 10404](https://github.com/facebook/react-native/issues/10404)
 
