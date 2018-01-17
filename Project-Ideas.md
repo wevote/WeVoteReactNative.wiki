@@ -20,8 +20,8 @@ Or our [gitter channel](https://gitter.im/wevote/gsoc)
 
 The following people will likely be serving as admins & mentors for GSoC 2018:
 
--[Dale McGrew](https://github.com/DaleMcGrew)
--[Anisha Jain](https://github.com/jainanisha90)
--[Neelam Joshi](https://github.com/mnneelam)
--[Rohan Bhambhoria](https://github.com/RohanVB)
+- [Dale McGrew](https://github.com/DaleMcGrew)
+- [Anisha Jain](https://github.com/jainanisha90)
+- [Neelam Joshi](https://github.com/mnneelam)
+- [Rohan Bhambhoria](https://github.com/RohanVB)
 
